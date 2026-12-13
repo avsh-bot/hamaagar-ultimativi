@@ -27,7 +27,11 @@ const SEED = [
   { id:'b20', year:'year1', sem:2, subject:'גסטרואנטרולוגיה', name:'גסטרואנטרולוגיה — מבחן תרגול', type:'מבחן', status:'ready', url:'gastro_exam.html', builtin:true },
   { id:'b21', year:'year1', sem:2, subject:'גסטרואנטרולוגיה', name:'גסטרואנטרולוגיה — מדריך סיכום', type:'סיכום', status:'ready', url:'gastro_study_guide%20%282%29.html', builtin:true },
   { id:'b22', year:'year1', sem:2, subject:'פתופיזיולוגיה של טראומה', name:'פתופיזיולוגיה של טראומה — מבחן תרגול', type:'מבחן', status:'ready', url:'%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%A4%D7%AA%D7%95%D7%A4%D7%99%D7%96%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94_%D7%A9%D7%9C_%D7%98%D7%A8%D7%90%D7%95%D7%9E%D7%94.html', builtin:true },
+  { id:'b23', year:'year2', sem:1, subject:'מיומנויות', name:'מיומנויות — חשבון פרמקולוגי, פרוצדורות ומכשור', type:'מבחן', status:'ready', url:'%D7%9E%D7%99%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA_%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
 ];
+
+// Admin uploads that a built-in file in the repo now replaces (kept in Blob, just not listed).
+const REPLACED = new Set(['umwhsx4k9']); // old "תרגול חשבון פרמקולוגי" → b23
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
@@ -35,7 +39,7 @@ module.exports = async (req, res) => {
   try {
     const ov = await readOverrides();
     const hidden = new Set(ov.hidden || []);
-    const items = [...SEED.filter(i => !hidden.has(i.id)), ...(ov.items || [])];
+    const items = [...SEED.filter(i => !hidden.has(i.id)), ...(ov.items || []).filter(i => !REPLACED.has(i.id))];
     res.json({ items, hasBlob });
   } catch (e) {
     // never leave the site without a catalog
