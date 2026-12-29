@@ -33,6 +33,7 @@ const SEED = [
   { id:'b25', year:'year2', sem:1, subject:'אנדו ורבייה', name:'אנדו ורבייה — סיכום מלא', type:'סיכום', status:'ready', url:'%D7%90%D7%A0%D7%93%D7%95_%D7%95%D7%A8%D7%91%D7%99%D7%99%D7%94_%D7%A1%D7%99%D7%9B%D7%95%D7%9D_%D7%9E%D7%9C%D7%90_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
   { id:'b28', year:'year2', sem:1, subject:'מצבי חירום מיילדותיים', name:'מצבי חירום מיילדותיים — מבחן תרגול', type:'מבחן', status:'ready', url:'%D7%9E%D7%A6%D7%91%D7%99_%D7%97%D7%99%D7%A8%D7%95%D7%9D_%D7%9E%D7%99%D7%99%D7%9C%D7%93%D7%95%D7%AA%D7%99%D7%99%D7%9D_%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
   { id:'b27', year:'year2', sem:1, subject:'מצבי חירום מיילדותיים', name:'מצבי חירום מיילדותיים — סיכום אינטראקטיבי', type:'סיכום', status:'ready', url:'%D7%9E%D7%A6%D7%91%D7%99_%D7%97%D7%99%D7%A8%D7%95%D7%9D_%D7%9E%D7%99%D7%99%D7%9C%D7%93%D7%95%D7%AA%D7%99%D7%99%D7%9D_%D7%A1%D7%99%D7%9B%D7%95%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%90%D7%A7%D7%98%D7%99%D7%91%D7%99_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
+  { id:'b29', year:'year2', sem:1, subject:'טראומה', name:'טראומה — מבחן תרגול', type:'מבחן', status:'ready', url:'%D7%98%D7%A8%D7%90%D7%95%D7%9E%D7%94_%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
 ];
 
 // Admin uploads that a built-in file in the repo now replaces (kept in Blob, just not listed).
