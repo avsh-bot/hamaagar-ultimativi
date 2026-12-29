@@ -39,6 +39,7 @@ const SEED = [
   { id:'b32', year:'year2', sem:1, subject:'נוירופיזיולוגיה', name:'נוירופיזיולוגיה — מבחן תרגול', type:'מבחן', status:'ready', url:'%D7%A0%D7%95%D7%99%D7%A8%D7%95%D7%A4%D7%99%D7%96%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94_%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
   { id:'b34', year:'year2', sem:1, subject:'נוירופיזיולוגיה', name:'נוירופיזיולוגיה — סיכום אינטראקטיבי', type:'סיכום', status:'ready', url:'%D7%A0%D7%95%D7%99%D7%A8%D7%95%D7%A4%D7%99%D7%96%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94_%D7%A1%D7%99%D7%9B%D7%95%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%90%D7%A7%D7%98%D7%99%D7%91%D7%99_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
   { id:'b33', year:'year2', sem:1, subject:'חוסן', name:'חוסן — מבחן תרגול', type:'מבחן', status:'ready', url:'%D7%97%D7%95%D7%A1%D7%9F_%D7%9E%D7%91%D7%97%D7%9F_%D7%AA%D7%A8%D7%92%D7%95%D7%9C_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
+  { id:'b35', year:'year2', sem:1, subject:'חוסן', name:'חוסן — סיכום אינטראקטיבי', type:'סיכום', status:'ready', url:'%D7%97%D7%95%D7%A1%D7%9F_%D7%A1%D7%99%D7%9B%D7%95%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%90%D7%A7%D7%98%D7%99%D7%91%D7%99_%D7%9E%D7%97%D7%96%D7%95%D7%A829.html', builtin:true },
 ];
 
 // Admin uploads that a built-in file in the repo now replaces (kept in Blob, just not listed).
